@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="dimArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#777"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="720" fill="#f7f9fc"/>
+  <text x="450" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#172033"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">平衡车第一版机械俯视参考图</text>
+  <text x="450" y="64" text-anchor="middle" font-size="14" fill="#667085"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">尺寸为参考，最终按电机、电池、轮子实物测量</text>
+
+  <!-- Forward direction / axes -->
+  <line x1="90" y1="155" x2="90" y2="85" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="102" y="98" font-size="15" fill="#333" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">车头 / +X</text>
+  <line x1="90" y1="155" x2="155" y2="155" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="118" y="178" font-size="15" fill="#333" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">+Y</text>
+
+  <!-- Chassis -->
+  <rect x="180" y="140" width="540" height="420" rx="18" fill="#e9eef6" stroke="#344054" stroke-width="3"/>
+  <text x="450" y="548" text-anchor="middle" font-size="15" fill="#475467"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">底盘参考 140 × 100 mm（可先用纸板/亚克力 mockup）</text>
+
+  <!-- Wheels -->
+  <rect x="146" y="255" width="38" height="190" rx="19" fill="#1f2937" stroke="#111827" stroke-width="2"/>
+  <rect x="716" y="255" width="38" height="190" rx="19" fill="#1f2937" stroke="#111827" stroke-width="2"/>
+  <text x="165" y="475" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">左轮</text>
+  <text x="735" y="475" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">右轮</text>
+  <line x1="184" y1="350" x2="232" y2="350" stroke="#111827" stroke-width="5"/>
+  <line x1="668" y1="350" x2="716" y2="350" stroke="#111827" stroke-width="5"/>
+
+  <!-- Motors -->
+  <rect x="232" y="310" width="120" height="80" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <rect x="548" y="310" width="120" height="80" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="292" y="355" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e3a8a"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">左电机</text>
+  <text x="608" y="355" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e3a8a"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">右电机</text>
+
+  <!-- IMU at wheel axis center -->
+  <circle cx="450" cy="350" r="30" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <circle cx="450" cy="350" r="7" fill="#d97706"/>
+  <text x="450" y="404" text-anchor="middle" font-size="15" font-weight="bold" fill="#92400e"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">IMU / MPU6050</text>
+  <text x="450" y="423" text-anchor="middle" font-size="12" fill="#92400e"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">两轮中心、靠近轮轴、减震安装</text>
+
+  <!-- Electronics -->
+  <rect x="330" y="185" width="110" height="62" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <rect x="460" y="185" width="110" height="62" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <text x="385" y="224" text-anchor="middle" font-size="16" font-weight="bold" fill="#166534"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">C8T6</text>
+  <text x="515" y="224" text-anchor="middle" font-size="16" font-weight="bold" fill="#075985"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">TB6612</text>
+
+  <!-- Battery -->
+  <rect x="330" y="435" width="240" height="80" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="3"/>
+  <text x="450" y="470" text-anchor="middle" font-size="16" font-weight="bold" fill="#9d174d"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">3S 3000mAh 电池</text>
+  <text x="450" y="495" text-anchor="middle" font-size="13" fill="#9d174d"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">低置、居中；XT30 放电，DC 充电</text>
+
+  <!-- Optional display -->
+  <rect x="600" y="445" width="90" height="58" rx="8" fill="#f3e8ff" stroke="#9333ea" stroke-width="2"/>
+  <text x="645" y="479" text-anchor="middle" font-size="14" font-weight="bold" fill="#6b21a8"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">OLED/显示</text>
+
+  <!-- Wheelbase dimension -->
+  <line x1="165" y1="575" x2="165" y2="555" stroke="#777" stroke-width="1"/>
+  <line x1="735" y1="575" x2="735" y2="555" stroke="#777" stroke-width="1"/>
+  <line x1="165" y1="565" x2="735" y2="565" stroke="#777" stroke-width="1.5"
+        marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="450" y="588" text-anchor="middle" font-size="15" fill="#475467"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">轮距（两轮中心）参考 110~130mm</text>
+
+  <!-- Wheel diameter dimension -->
+  <line x1="112" y1="255" x2="130" y2="255" stroke="#777" stroke-width="1"/>
+  <line x1="112" y1="445" x2="130" y2="445" stroke="#777" stroke-width="1"/>
+  <line x1="121" y1="255" x2="121" y2="445" stroke="#777" stroke-width="1.5"
+        marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="74" y="355" text-anchor="middle" font-size="14" fill="#475467"
+        transform="rotate(-90 74 355)" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">轮径 65mm</text>
+
+  <!-- Chassis width dimension -->
+  <line x1="180" y1="118" x2="180" y2="132" stroke="#777" stroke-width="1"/>
+  <line x1="720" y1="118" x2="720" y2="132" stroke="#777" stroke-width="1"/>
+  <line x1="180" y1="124" x2="720" y2="124" stroke="#777" stroke-width="1.5"
+        marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+  <text x="450" y="113" text-anchor="middle" font-size="14" fill="#475467"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">底盘参考宽度 140mm</text>
+
+  <!-- Notes -->
+  <text x="450" y="680" text-anchor="middle" font-size="13" fill="#667085"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">IMU 尽量低、靠近轮轴；电池低置；电机大电流线走两侧，远离 I2C 和 IMU</text>
+  <text x="450" y="702" text-anchor="middle" font-size="12" fill="#98a2b3"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">本图只表达位置关系，不代表最终孔位和外形</text>
+</svg>

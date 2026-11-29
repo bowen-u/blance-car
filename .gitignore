@@ -1,0 +1,42 @@
+# Keil build products
+Objects/
+Listings/
+*.o
+*.d
+*.dep
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+*.build_log.htm
+*.uvguix.*
+*.uvoptx
+*.scvd
+
+# IDE and workspace
+.vscode/
+.idea/
+*.code-workspace
+workspace.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local logs and captures
+*.log
+*.csv
+*.png~
