@@ -19,6 +19,19 @@
 
 ![机械俯视参考](../hardware/mechanical-top-view.png)
 
+## 3D 打印模型
+
+实际已建模两个 3D 打印件：
+
+- [bottom_plate.stl](../hardware/mechanical/bottom_plate.stl)：下层底板和电池槽。
+- [pcb_plate.stl](../hardware/mechanical/pcb_plate.stl)：上层 PCB 承载板。
+
+![3D 打印件切片预览](../hardware/mechanical/stl-slice-preview.png)
+
+模型均为 `130 × 110mm` 外框。底板主体厚约 4mm，电池槽从 Z=4mm 抬高到 Z=10mm；上层板厚 3mm，按装配坐标位于 Z=29–32mm，因此底板顶面到上板的净距约 25mm。
+
+尺寸与打印前检查见 [mechanical/README.md](../hardware/mechanical/README.md)。当前仍需重点确认主 PCB 四孔与上板孔距、电池槽余量以及左右电机本体干涉。
+
 ## 2. 实测尺寸
 
 | 项目 | 数值 |

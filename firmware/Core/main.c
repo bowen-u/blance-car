@@ -76,7 +76,7 @@ int main(void)
     {
         uint32_t now = g_sys_ms;
 
-        if ((uint32_t)(now - last_10ms) >= 10U)
+        if ((uint32_t)(now - last_10ms) >= 10U)//读姿态并执行直立内环；输入是速度环给出的目标角度，输出是平均 PWM
         {
             last_10ms = now;
             Control_HandleKey(KEY_Scan10ms());//先读取按键状态，然后处理按键指令

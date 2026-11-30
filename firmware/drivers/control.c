@@ -122,7 +122,7 @@ void Control_HandleKey(uint8_t key)
     } //如果当前是 ARMED（运行中）：按下按键直接切回 DISARMED，PWM 清零并关闭 STBY。
 }
 
-void Control_Tick10ms(void)//直立环核心
+void Control_Tick10ms(void)//读取实时倾角；输入是速度环给出的目标角度，输出是平均 PWM
 {
     MPU6050_Data_t data;
 
