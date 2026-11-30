@@ -31,6 +31,10 @@ __pycache__/
 venv/
 .pytest_cache/
 
+# PC-side test binaries
+tests/*.exe
+tests/*.out
+
 # OS
 .DS_Store
 Thumbs.db
