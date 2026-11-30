@@ -110,6 +110,7 @@ balance-robot/
 - [硬件设计：方案、电源树和引脚](docs/hardware_design.md)
 - [控制理论：滤波、串级 PID、状态机和调参](docs/control_theory.md)
 - [设计思路合集：从感知到状态机的完整推理](docs/design_notes.md)
+- [PID 学习笔记：单元测试、积分饱和与输出链路](docs/pid-learning-notes.md)
 - [烧板事故复盘](docs/burn_incident.md)
 - [机械结构与测量](docs/mechanical.md)
 - [元器件清单](hardware/BOM.md)
